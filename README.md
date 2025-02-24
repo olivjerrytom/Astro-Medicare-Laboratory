@@ -1,7 +1,5 @@
 # Astro-Medicare-Laboratory
 Astro-Medicare-Laboratory (using PHP)
-# Astro Medicare Laboratory
-
 ## Local Installation Guide
 
 ### Steps to Set Up

@@ -1,5 +1,5 @@
 # Astro-Medicare-Laboratory
-Astro-Medicare-Laboratory (using PHP)
+Astro-Medicare-Laboratory (using PHP) - Precision in every test, trust in every result – the heart of a medical laboratory
 ## Local Installation Guide
 
 ### Steps to Set Up
